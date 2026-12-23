@@ -52,7 +52,7 @@ interface RelatedLink {
 const RELATED_LINKS: RelatedLink[] = [
   {
     url: 'https://agrichem-guide.vercel.app/',
-    image: 'https://agrichem-guide.vercel.app/og-image.png',
+    image: 'https://agrichem-guide.vercel.app/og-image.png?v=20261223',
     alt: 'পেস্টিসাইডনেক্সট (PesticideNext) — পরের স্প্রে, আর ভুল হবে না।',
     titleEn: 'PesticideNext — this app',
     titleBn: 'পেস্টিসাইডনেক্সট — এই অ্যাপ',
