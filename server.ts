@@ -408,7 +408,7 @@ async function startServer() {
     // production domain), agrichem-guide.vercel.app (Vercel preview fallback),
     // localhost, and any custom domain — crawlers always see fully-qualified
     // absolute URLs that match the host they actually fetched the page from.
-    const PROD_PLACEHOLDER = "https://pesticide.krishiai.live";
+    const PROD_PLACEHOLDER = "https://agrichem-guide.vercel.app";
     let cachedIndexHtml: string | null = null;
     const getIndexHtml = (): string => {
       if (cachedIndexHtml === null) {
