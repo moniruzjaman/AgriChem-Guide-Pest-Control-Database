@@ -23,7 +23,7 @@ where to look when you need to change something.
 | `PULL_REQUEST_DESCRIPTION.md` | Frozen record of the 86th/87th PTAC data-refresh PR |
 | `metadata.json` | AI Studio app metadata (name + Bangla description) |
 | `app.config.ts` | Managed-project brand asset (live PWA icon URL) |
-| `index.html` | App shell — SEO/OG/Twitter meta, canonical = pesticide.krishiai.live |
+| `index.html` | App shell — SEO/OG/Twitter meta, canonical = agrichem-guide.vercel.app |
 | `server.ts` | Express server: `/api/visitors/*` counter, `/api/ppw/search` proxy, Vite dev middleware, prod static + OG URL rewriting |
 | `package.json` / `package-lock.json` / `bun.lock` | npm + bun dependency manifests (`pesticidenext`) |
 | `requirements.txt` | Pinned Python dependencies for the data pipeline (pandas, openpyxl, reportlab, pdfplumber, beautifulsoup4) |
