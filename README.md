@@ -5,7 +5,7 @@
 
 A bilingual (Bangla / English) Progressive Web App that helps farmers, dealers, and field officers in Bangladesh choose the right pesticide, dose it correctly, and rotate modes of action to prevent resistance.
 
-**Live:** [pesticide.krishiai.live](https://agrichem-guide.vercel.app/) (Vercel) · **Preview:** [agrichem-guide.vercel.app](https://agrichem-guide.vercel.app/)
+**Live:** [agrichem-guide.vercel.app](https://agrichem-guide.vercel.app/) (Vercel) · **Preview:** [agrichem-guide.vercel.app](https://agrichem-guide.vercel.app/)
 
 **Repo map:** [INDEX.md](INDEX.md) · **History:** [CHANGELOG.md](CHANGELOG.md) · **Contributing:** [CONTRIBUTING.md](CONTRIBUTING.md) · **License:** [MIT](LICENSE)
 
@@ -58,7 +58,7 @@ The app uses a "pain-point editorial" design language across all tabs:
 
 ```
 ├── server.ts               # Express server: visitor API, Vite dev middleware, prod static + OG rewriting
-├── index.html              # App shell with SEO/OG/Twitter meta tags (canonical = pesticide.krishiai.live)
+├── index.html              # App shell with SEO/OG/Twitter meta tags (canonical = agrichem-guide.vercel.app)
 ├── vite.config.ts          # Vite + PWA config (cacheId: 'pn-v5', skipWaiting, cleanupOutdatedCaches)
 ├── metadata.json           # AI Studio app metadata (name = tagline)
 ├── data_raw/               # Source CSVs (DAE pesticide registers, product lists, policy enrichment sidecar)
@@ -199,9 +199,9 @@ Run `npm run integrate:registry:check` to preview the changes without writing.
 
 | Role | Domain | Notes |
 |------|--------|-------|
-| **Primary (canonical)** | `pesticide.krishiai.live` | Served by Vercel (`vercel.json` alias). Point DNS CNAME to `cname.vercel-dns.com`. |
+| **Primary (canonical)** | `agrichem-guide.vercel.app` | Served by Vercel (`vercel.json` alias). Point DNS CNAME to `cname.vercel-dns.com`. |
 | **Preview fallback** | `agrichem-guide.vercel.app` | Vercel preview deploy. |
-| **GitHub Pages** | `moniruzjaman.github.io/AgriChem-Guide-Pest-Control-Database` | Built by `.github/workflows/deploy.yml`. Custom-domain CNAME is stripped so Pages does not claim `pesticide.krishiai.live`. |
+| **GitHub Pages** | `moniruzjaman.github.io/AgriChem-Guide-Pest-Control-Database` | Built by `.github/workflows/deploy.yml`. Custom-domain CNAME is stripped so Pages does not claim `agrichem-guide.vercel.app`. |
 | **Local dev** | `localhost:3000` | `tsx server.ts` — Vite middleware mode. |
 
 ### Managed/runtime integration notes
@@ -215,7 +215,7 @@ Run `npm run integrate:registry:check` to preview the changes without writing.
 `index.html` is built with `https://agrichem-guide.vercel.app` as the placeholder origin in every OG / Twitter / canonical tag. At runtime in production mode, `server.ts` reads `X-Forwarded-Proto` and `X-Forwarded-Host` (or falls back to `req.protocol` + `req.headers.host`) to compute the actual origin the request was served from, then string-replaces `https://agrichem-guide.vercel.app` with that origin before responding.
 
 This means:
-- Crawlers fetching `pesticide.krishiai.live/...` see `pesticide.krishiai.live` URLs (correct).
+- Crawlers fetching `agrichem-guide.vercel.app/...` see `agrichem-guide.vercel.app` URLs (correct).
 - Crawlers fetching `agrichem-guide.vercel.app/...` see `agrichem-guide.vercel.app` URLs (correct for that preview).
 - Crawlers fetching `localhost:3000` see `http://localhost:3000` URLs (correct for local debugging).
 
