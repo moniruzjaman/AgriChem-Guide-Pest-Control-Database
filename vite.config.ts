@@ -66,7 +66,7 @@ function aistudioMediaPlugin(): Plugin {
 // LINT.ThenChange(//depot/google3/java/com/google/alkali/boq/makersuite/applet_dev_service/templates/initializers/react_theme/vite.config.ts:aistudio_media_plugin)
 
 export default defineConfig(() => {
-  // pesticide.krishiai.live is served by Vercel at the domain root, so
+  // agrichem-guide.vercel.app is served by Vercel at the domain root, so
   // `base` is `/`. GitHub Pages remains a github.io fallback — set
   // `BASE_PATH=/<repo>/` in CI if that path deploy is needed.
   const BASE_PATH = process.env.BASE_PATH || '/';
@@ -98,7 +98,7 @@ export default defineConfig(() => {
           // Self-hosted fonts CSS + woff2 files (replaces Google Fonts CDN).
           'fonts/fonts.css',
           'fonts/*.woff2',
-          // pesticide.krishiai.live is served by Vercel, not GitHub Pages.
+          // agrichem-guide.vercel.app is served by Vercel, not GitHub Pages.
         ],
         // Single source of truth for the PWA manifest (served at
         // /manifest.webmanifest and linked automatically by vite-plugin-pwa).
