@@ -16,7 +16,7 @@
  * - Pesticide Act 2018      https://raw.githubusercontent.com/moniruzjaman/pesticide_act_2018/main/public/og-image.png
  * - Pesticide Reform        https://raw.githubusercontent.com/moniruzjaman/pesticide-reform/main/social-preview.png
  * - Portfolio               https://moniruzjaman.github.io/portfolio/og/home.png
- * - PesticideNext (self)    https://pesticide.krishiai.live/og-image.png
+ * - PesticideNext (self)    https://agrichem-guide.vercel.app/og-image.png
  */
 
 export type EcosystemAppKind = 'diagnosis' | 'legal' | 'policy' | 'portfolio' | 'self';
@@ -153,8 +153,8 @@ export const ECOSYSTEM_APPS: EcosystemApp[] = [
   },
   {
     id: 'pesticidenext',
-    url: 'https://pesticide.krishiai.live/',
-    image: 'https://pesticide.krishiai.live/og-image.png',
+    url: 'https://agrichem-guide.vercel.app/',
+    image: 'https://agrichem-guide.vercel.app/og-image.png',
     alt: 'পেস্টিসাইডনেক্সট (PesticideNext) — পরের স্প্রে, আর ভুল হবে না।',
     titleEn: 'PesticideNext — this app',
     titleBn: 'পেস্টিসাইডনেক্সট — এই অ্যাপ',
