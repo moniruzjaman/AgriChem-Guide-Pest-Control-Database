@@ -100,7 +100,7 @@ export const ShareModal: React.FC<ShareModalProps> = ({
     }
   }, [isOpen, activeTab]);
 
-  const origin = typeof window !== 'undefined' ? window.location.origin : 'https://pesticide.krishiai.live';
+  const origin = typeof window !== 'undefined' ? window.location.origin : 'https://agrichem-guide.vercel.app';
 
   // Build the share URL. `?from=share` tags the link so the recipient's visit
   // is recorded as share-originated (analytics.ts:detectSharedVisit). The
