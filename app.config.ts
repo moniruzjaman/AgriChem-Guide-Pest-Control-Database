@@ -1,3 +1,3 @@
 export default {
-  logoUrl: "https://pesticide.krishiai.live/icons/icon-512.png",
+  logoUrl: "https://agrichem-guide.vercel.app/icons/icon-512.png",
 };
