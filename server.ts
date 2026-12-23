@@ -404,8 +404,8 @@ async function startServer() {
     // the raw HTML the server returns. If that HTML points at the wrong
     // domain (or worse, a relative path), the crawler either fetches a 404
     // for the OG image or drops the preview entirely. This middleware makes
-    // the same built bundle work on pesticide.krishiai.live (the canonical
-    // production domain), agrichem-guide.vercel.app (Vercel preview fallback),
+    // the same built bundle work on agrichem-guide.vercel.app (the canonical
+    // production domain), agrichem-guide.vercel.app (Vercel production fallback),
     // localhost, and any custom domain — crawlers always see fully-qualified
     // absolute URLs that match the host they actually fetched the page from.
     const PROD_PLACEHOLDER = "https://agrichem-guide.vercel.app";
