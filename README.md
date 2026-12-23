@@ -5,7 +5,7 @@
 
 A bilingual (Bangla / English) Progressive Web App that helps farmers, dealers, and field officers in Bangladesh choose the right pesticide, dose it correctly, and rotate modes of action to prevent resistance.
 
-**Live:** [pesticide.krishiai.live](https://pesticide.krishiai.live/) (Vercel) · **Preview:** [agrichem-guide.vercel.app](https://agrichem-guide.vercel.app/)
+**Live:** [pesticide.krishiai.live](https://agrichem-guide.vercel.app/) (Vercel) · **Preview:** [agrichem-guide.vercel.app](https://agrichem-guide.vercel.app/)
 
 **Repo map:** [INDEX.md](INDEX.md) · **History:** [CHANGELOG.md](CHANGELOG.md) · **Contributing:** [CONTRIBUTING.md](CONTRIBUTING.md) · **License:** [MIT](LICENSE)
 
@@ -212,7 +212,7 @@ Run `npm run integrate:registry:check` to preview the changes without writing.
 
 ### How OG URL rewriting works
 
-`index.html` is built with `https://pesticide.krishiai.live` as the placeholder origin in every OG / Twitter / canonical tag. At runtime in production mode, `server.ts` reads `X-Forwarded-Proto` and `X-Forwarded-Host` (or falls back to `req.protocol` + `req.headers.host`) to compute the actual origin the request was served from, then string-replaces `https://pesticide.krishiai.live` with that origin before responding.
+`index.html` is built with `https://agrichem-guide.vercel.app` as the placeholder origin in every OG / Twitter / canonical tag. At runtime in production mode, `server.ts` reads `X-Forwarded-Proto` and `X-Forwarded-Host` (or falls back to `req.protocol` + `req.headers.host`) to compute the actual origin the request was served from, then string-replaces `https://agrichem-guide.vercel.app` with that origin before responding.
 
 This means:
 - Crawlers fetching `pesticide.krishiai.live/...` see `pesticide.krishiai.live` URLs (correct).
